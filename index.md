@@ -1,6 +1,6 @@
 # The World of Open Source
 
-## [awesome list](awesome-opensource/#contents) of open source resources
+## [awesome list](awesome-open-source-ecosystem/#contents) of open source resources
 
 ## [awesome table](https://open-source.world/awesome-opensource-projects/) of open source projects
 
